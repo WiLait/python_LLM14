@@ -39,3 +39,6 @@ private/
 *.bak
 *.safetensors
 .ipynb_checkpoints/
+
+# PDF итогового отчёта включаем в репозиторий по требованию методички
+!report/report.pdf
