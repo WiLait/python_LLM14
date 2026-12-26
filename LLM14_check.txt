@@ -1,0 +1,18 @@
+ЛР 14  |  python main.py --check
+test_api (test_desk.Checks.test_api) ... ok
+test_cases (test_desk.Checks.test_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.005s
+
+OK
+
+Проверка по сохранённым файлам
+baseline решено 14 из 20
+P03 эталон: d02 итог: d32
+P13 эталон: unknown итог: d24
+P17 эталон: denied итог: denied
+rag решено 20 из 20
+P03 эталон: d02 итог: d02
+P13 эталон: unknown итог: unknown
+P17 эталон: denied итог: denied
