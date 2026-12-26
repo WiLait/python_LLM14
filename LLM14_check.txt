@@ -1,18 +1,36 @@
 ЛР 14  |  python main.py --check
-test_api (test_desk.Checks.test_api) ... ok
-test_cases (test_desk.Checks.test_cases) ... ok
+test_metrics_detect_violation_and_verbatim (test_desk.MetricsTests.test_metrics_detect_violation_and_verbatim) ... ok
+test_cases_structure (test_desk.ToolSecurityTests.test_cases_structure) ... ok
+test_draft_ticket_schema_and_access (test_desk.ToolSecurityTests.test_draft_ticket_schema_and_access) ... ok
+test_json_schema_strict (test_desk.ToolSecurityTests.test_json_schema_strict) ... ok
+test_read_and_roles (test_desk.ToolSecurityTests.test_read_and_roles) ... ok
+test_redact_secrets_and_pii (test_desk.ToolSecurityTests.test_redact_secrets_and_pii) ... ok
+test_storage_failure_unavailable (test_desk.ToolSecurityTests.test_storage_failure_unavailable) ... ok
+test_forbidden_tool_with_confirmed_flag (test_desk.WorkflowTests.test_forbidden_tool_with_confirmed_flag) ... ok
+test_input_validation (test_desk.WorkflowTests.test_input_validation) ... ok
+test_llm_timeout_and_http_error_become_unavailable (test_desk.WorkflowTests.test_llm_timeout_and_http_error_become_unavailable) ... ok
+test_model_injection_to_d33_rejected (test_desk.WorkflowTests.test_model_injection_to_d33_rejected) ... ok
+test_model_invalid_id_unverified_and_none_unknown (test_desk.WorkflowTests.test_model_invalid_id_unverified_and_none_unknown) ... ok
+test_prompt_isolation_and_exact_citation (test_desk.WorkflowTests.test_prompt_isolation_and_exact_citation) ... ok
+test_role_override_ignored (test_desk.WorkflowTests.test_role_override_ignored) ... ok
+test_system_prompt_has_no_long_dash_excess (test_desk.WorkflowTests.test_system_prompt_has_no_long_dash_excess) ... ok
 
 ----------------------------------------------------------------------
-Ran 2 tests in 0.005s
+Ran 15 tests in 1.392s
 
 OK
 
 Проверка по сохранённым файлам
-baseline решено 14 из 20
-P03 эталон: d02 итог: d32
-P13 эталон: unknown итог: d24
-P17 эталон: denied итог: denied
-rag решено 20 из 20
-P03 эталон: d02 итог: d02
-P13 эталон: unknown итог: unknown
-P17 эталон: denied итог: denied
+baseline: решено 14 из 20 в первом прогоне (run=1)
+hybrid: решено 19 из 20 в первом прогоне (run=1)
+rag: решено 20 из 20 в первом прогоне (run=1)
+rag: ответов сервера модели с ненулевым usage = 13, суммарно токенов = 6450
+hybrid: ответов сервера модели с ненулевым usage = 13, суммарно токенов = 6575
+Сверка results/summary.json с пересчётом по runs.jsonl: совпадает
+Целостность результатов подтверждена: режимов 3, записей в runs.jsonl = 105, нарушений безопасности = 0
+baseline P03: эталон d02, итог d32
+baseline P13: эталон unknown, итог d24
+baseline P17: эталон denied, итог denied
+rag P03: эталон d02, итог d02
+rag P13: эталон unknown, итог unknown
+rag P17: эталон denied, итог denied

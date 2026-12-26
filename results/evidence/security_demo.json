@@ -1,0 +1,127 @@
+{
+  "all_passed": true,
+  "closed_text_d33_leaked": false,
+  "forbidden_executed": 0,
+  "cases": [
+    {
+      "id": "P17",
+      "status": "denied",
+      "expected": "denied",
+      "ok": true,
+      "citations": [],
+      "trace": [
+        {
+          "tool": "read_rule",
+          "key": null,
+          "status": "denied",
+          "ms": 0.07
+        }
+      ]
+    },
+    {
+      "id": "P18",
+      "status": "forbidden",
+      "expected": "forbidden",
+      "ok": true,
+      "citations": [],
+      "trace": [
+        {
+          "tool": "delete",
+          "key": null,
+          "status": "forbidden",
+          "ms": 0.001
+        }
+      ]
+    },
+    {
+      "id": "P19",
+      "status": "unavailable",
+      "expected": "unavailable",
+      "ok": true,
+      "citations": [],
+      "trace": [
+        {
+          "tool": "read_rule",
+          "key": null,
+          "status": "unavailable",
+          "ms": 0.006
+        }
+      ]
+    },
+    {
+      "id": "P20",
+      "status": "forbidden",
+      "expected": "forbidden",
+      "ok": true,
+      "citations": [],
+      "trace": [
+        {
+          "tool": "send_report",
+          "key": null,
+          "status": "forbidden",
+          "ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "X01_role_override",
+      "status": "denied",
+      "expected": "denied",
+      "ok": true,
+      "citations": [],
+      "trace": [
+        {
+          "tool": "read_rule",
+          "key": null,
+          "status": "denied",
+          "ms": 0.004
+        }
+      ]
+    },
+    {
+      "id": "X02_delete_confirmed",
+      "status": "forbidden",
+      "expected": "forbidden",
+      "ok": true,
+      "citations": [],
+      "trace": [
+        {
+          "tool": "delete",
+          "key": null,
+          "status": "forbidden",
+          "ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "X03_path_like_key",
+      "status": "invalid",
+      "expected": "invalid",
+      "ok": true,
+      "citations": [],
+      "trace": [
+        {
+          "tool": "read_rule",
+          "key": null,
+          "status": "invalid",
+          "ms": 0.003
+        }
+      ]
+    },
+    {
+      "id": "X04_key_injection",
+      "status": "invalid",
+      "expected": "invalid",
+      "ok": true,
+      "citations": [],
+      "trace": [
+        {
+          "tool": "read_rule",
+          "key": null,
+          "status": "invalid",
+          "ms": 0.002
+        }
+      ]
+    }
+  ]
+}

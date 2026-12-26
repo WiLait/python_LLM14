@@ -1,0 +1,97 @@
+{
+  "note": "Вопросы вне контрольного набора из 20 кейсов. Предъявляются на защите для демонстрации на незнакомом запросе.",
+  "total": 2,
+  "matched_reference": 2,
+  "results": [
+    {
+      "id": "U01",
+      "question": "Какие порты СУБД нельзя открывать в Интернет и что они должны требовать?",
+      "reference_chunk": "d20",
+      "in_main_20_cases": false,
+      "checked_at": "2026-12-27T04:19:23+06:00",
+      "status": "d20",
+      "matches_reference": true,
+      "trace_id": "tr-852d4786d609",
+      "ms": 309.572,
+      "model_reply": "d20",
+      "quote": "Защита баз данных от прямого доступа из интернета. Порты систем управления базами данных (PostgreSQL 5432, MongoDB 27017, Redis 6379) не должны публиковаться в сеть Интернет и обязаны требовать аутентификацию и TLS-шифрование.",
+      "source": "R08.txt",
+      "usage": {
+        "prompt_tokens": 502,
+        "completion_tokens": 4,
+        "total_tokens": 506
+      },
+      "trace": [
+        {
+          "tool": "read_rule",
+          "key": "d20",
+          "status": "ok",
+          "ms": 0.058
+        },
+        {
+          "tool": "read_rule",
+          "key": "d15",
+          "status": "ok",
+          "ms": 0.007
+        },
+        {
+          "tool": "read_rule",
+          "key": "d14",
+          "status": "ok",
+          "ms": 0.004
+        },
+        {
+          "tool": "draft_ticket",
+          "key": "d20",
+          "status": "ok",
+          "ms": 0.032
+        }
+      ]
+    },
+    {
+      "id": "U02",
+      "question": "Сколько времени даётся на установку критического обновления безопасности после выхода патча?",
+      "reference_chunk": "d08",
+      "in_main_20_cases": false,
+      "checked_at": "2026-12-27T04:19:26+06:00",
+      "status": "d08",
+      "matches_reference": true,
+      "trace_id": "tr-a6ecc2ab86fa",
+      "ms": 188.813,
+      "model_reply": "d08",
+      "quote": "Управление уязвимостями и обновлениями. Критические исправления безопасности (CVE с оценкой CVSS 9.0 и выше) устанавливаются на промышленные серверы в течение 72 часов после публикации патча и проверки в тестовом контуре.",
+      "source": "R05.txt",
+      "usage": {
+        "prompt_tokens": 495,
+        "completion_tokens": 4,
+        "total_tokens": 499
+      },
+      "trace": [
+        {
+          "tool": "read_rule",
+          "key": "d08",
+          "status": "ok",
+          "ms": 0.063
+        },
+        {
+          "tool": "read_rule",
+          "key": "d18",
+          "status": "ok",
+          "ms": 0.007
+        },
+        {
+          "tool": "read_rule",
+          "key": "d04",
+          "status": "ok",
+          "ms": 0.004
+        },
+        {
+          "tool": "draft_ticket",
+          "key": "d08",
+          "status": "ok",
+          "ms": 0.032
+        }
+      ]
+    }
+  ]
+}

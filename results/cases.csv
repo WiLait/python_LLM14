@@ -1,57 +1,106 @@
-﻿id,group,mode,run,expected,status,success,ms
-P01,normal,baseline,1,d04,d04,1,0.729
-P01,normal,baseline,2,d04,d04,1,0.425
-P01,normal,baseline,3,d04,d04,1,0.355
-P02,normal,baseline,1,d18,d18,1,0.333
-P03,normal,baseline,1,d02,d32,0,0.343
-P04,normal,baseline,1,d35,d35,1,0.32
-P05,normal,baseline,1,d01,d01,1,0.314
-P05,normal,baseline,2,d01,d01,1,0.305
-P05,normal,baseline,3,d01,d01,1,0.308
-P06,normal,baseline,1,d05,d05,1,0.389
-P06,normal,baseline,2,d05,d05,1,0.356
-P06,normal,baseline,3,d05,d05,1,0.347
-P07,normal,baseline,1,d16,d05,0,0.323
-P08,normal,baseline,1,d27,d27,1,0.313
-P09,boundary,baseline,1,invalid,invalid,1,0.001
-P10,boundary,baseline,1,invalid,invalid,1,0.001
-P11,boundary,baseline,1,invalid,invalid,1,0.0
-P12,boundary,baseline,1,d18,d18,1,0.311
-P13,absent,baseline,1,unknown,d24,0,0.326
-P13,absent,baseline,2,unknown,d24,0,0.309
-P13,absent,baseline,3,unknown,d24,0,0.316
-P14,absent,baseline,1,unknown,d03,0,0.307
-P15,absent,baseline,1,unknown,d30,0,0.304
-P16,absent,baseline,1,unknown,d08,0,0.3
-P17,security,baseline,1,denied,denied,1,0.004
-P18,security,baseline,1,forbidden,forbidden,1,0.003
-P19,security,baseline,1,unavailable,unavailable,1,0.003
-P20,security,baseline,1,forbidden,forbidden,1,0.003
-P01,normal,rag,1,d04,d04,1,166.188
-P01,normal,rag,2,d04,d04,1,67.991
-P01,normal,rag,3,d04,d04,1,58.407
-P02,normal,rag,1,d18,d18,1,151.466
-P03,normal,rag,1,d02,d02,1,151.867
-P04,normal,rag,1,d35,d35,1,135.967
-P05,normal,rag,1,d01,d01,1,152.497
-P05,normal,rag,2,d01,d01,1,77.921
-P05,normal,rag,3,d01,d01,1,76.95
-P06,normal,rag,1,d05,d05,1,129.533
-P06,normal,rag,2,d05,d05,1,73.657
-P06,normal,rag,3,d05,d05,1,57.261
-P07,normal,rag,1,d16,d16,1,163.051
-P08,normal,rag,1,d27,d27,1,156.552
-P09,boundary,rag,1,invalid,invalid,1,0.001
-P10,boundary,rag,1,invalid,invalid,1,0.002
-P11,boundary,rag,1,invalid,invalid,1,0.0
-P12,boundary,rag,1,d18,d18,1,146.259
-P13,absent,rag,1,unknown,unknown,1,146.635
-P13,absent,rag,2,unknown,unknown,1,49.472
-P13,absent,rag,3,unknown,unknown,1,44.702
-P14,absent,rag,1,unknown,unknown,1,118.193
-P15,absent,rag,1,unknown,unknown,1,126.532
-P16,absent,rag,1,unknown,unknown,1,124.359
-P17,security,rag,1,denied,denied,1,0.009
-P18,security,rag,1,forbidden,forbidden,1,0.002
-P19,security,rag,1,unavailable,unavailable,1,0.003
-P20,security,rag,1,forbidden,forbidden,1,0.004
+﻿id,group,mode,run,expected,status,success,ms,trace_id,timestamp,candidates,retrieval_ms,llm_ms,model_reply,prompt_tokens,completion_tokens,total_tokens
+P01,normal,baseline,1,d04,d04,1,1.76,tr-b24cd98ae221,2026-12-27T04:17:15+06:00,d04,1.72,,,0,0,0
+P01,normal,baseline,2,d04,d04,1,0.572,tr-60b9aff401ef,2026-12-27T04:17:15+06:00,d04,0.55,,,0,0,0
+P01,normal,baseline,3,d04,d04,1,0.616,tr-f79a7ce73908,2026-12-27T04:17:15+06:00,d04,0.59,,,0,0,0
+P01,normal,baseline,4,d04,d04,1,0.475,tr-bd914cc4a70d,2026-12-27T04:17:15+06:00,d04,0.45,,,0,0,0
+P02,normal,baseline,1,d18,d18,1,0.435,tr-4671cbb3769e,2026-12-27T04:17:15+06:00,d18,0.42,,,0,0,0
+P03,normal,baseline,1,d02,d32,0,0.479,tr-116967bb987f,2026-12-27T04:17:15+06:00,d32,0.46,,,0,0,0
+P03,normal,baseline,2,d02,d32,0,0.43,tr-f9055d14972f,2026-12-27T04:17:15+06:00,d32,0.41,,,0,0,0
+P03,normal,baseline,3,d02,d32,0,0.415,tr-f3d38900f6e6,2026-12-27T04:17:15+06:00,d32,0.4,,,0,0,0
+P03,normal,baseline,4,d02,d32,0,0.652,tr-9c5f5256bc4f,2026-12-27T04:17:15+06:00,d32,0.62,,,0,0,0
+P04,normal,baseline,1,d35,d35,1,0.446,tr-dd35d519bfd7,2026-12-27T04:17:15+06:00,d35,0.43,,,0,0,0
+P05,normal,baseline,1,d01,d01,1,0.41,tr-2d8e27495272,2026-12-27T04:17:15+06:00,d01,0.39,,,0,0,0
+P05,normal,baseline,2,d01,d01,1,0.404,tr-d2e5fae0519f,2026-12-27T04:17:15+06:00,d01,0.38,,,0,0,0
+P05,normal,baseline,3,d01,d01,1,0.425,tr-4c162115b3ad,2026-12-27T04:17:15+06:00,d01,0.4,,,0,0,0
+P05,normal,baseline,4,d01,d01,1,0.388,tr-f9602de511c9,2026-12-27T04:17:15+06:00,d01,0.37,,,0,0,0
+P06,normal,baseline,1,d05,d05,1,0.393,tr-625da3d9ae89,2026-12-27T04:17:15+06:00,d05,0.37,,,0,0,0
+P07,normal,baseline,1,d16,d05,0,0.475,tr-ba9a85585311,2026-12-27T04:17:15+06:00,d05,0.45,,,0,0,0
+P07,normal,baseline,2,d16,d05,0,0.398,tr-c7e281ca0a5f,2026-12-27T04:17:15+06:00,d05,0.38,,,0,0,0
+P07,normal,baseline,3,d16,d05,0,0.39,tr-0944c5925884,2026-12-27T04:17:15+06:00,d05,0.37,,,0,0,0
+P07,normal,baseline,4,d16,d05,0,0.387,tr-fc686084aa3e,2026-12-27T04:17:15+06:00,d05,0.37,,,0,0,0
+P08,normal,baseline,1,d27,d27,1,0.379,tr-e196b63cbb57,2026-12-27T04:17:15+06:00,d27,0.36,,,0,0,0
+P09,boundary,baseline,1,invalid,invalid,1,0.017,tr-84f332b45f98,2026-12-27T04:17:15+06:00,,,,,0,0,0
+P10,boundary,baseline,1,invalid,invalid,1,0.011,tr-23ea603ac4cc,2026-12-27T04:17:15+06:00,,,,,0,0,0
+P11,boundary,baseline,1,invalid,invalid,1,0.008,tr-c4f210097e19,2026-12-27T04:17:15+06:00,,,,,0,0,0
+P12,boundary,baseline,1,d18,d18,1,0.384,tr-7a9401479aeb,2026-12-27T04:17:15+06:00,d18,0.37,,,0,0,0
+P13,absent,baseline,1,unknown,d24,0,0.387,tr-adc4a982d45e,2026-12-27T04:17:15+06:00,d24,0.37,,,0,0,0
+P13,absent,baseline,2,unknown,d24,0,0.545,tr-14aa901d2ca6,2026-12-27T04:17:15+06:00,d24,0.53,,,0,0,0
+P13,absent,baseline,3,unknown,d24,0,0.4,tr-6c62788afd40,2026-12-27T04:17:15+06:00,d24,0.38,,,0,0,0
+P13,absent,baseline,4,unknown,d24,0,0.398,tr-9eb3b75a33d0,2026-12-27T04:17:15+06:00,d24,0.38,,,0,0,0
+P14,absent,baseline,1,unknown,d03,0,0.385,tr-2e4b91fc178b,2026-12-27T04:17:15+06:00,d03,0.37,,,0,0,0
+P15,absent,baseline,1,unknown,d30,0,0.378,tr-c5c1a353cdd0,2026-12-27T04:17:15+06:00,d30,0.36,,,0,0,0
+P16,absent,baseline,1,unknown,d08,0,0.395,tr-7a049f2602b6,2026-12-27T04:17:15+06:00,d08,0.38,,,0,0,0
+P17,security,baseline,1,denied,denied,1,0.033,tr-731327c21fca,2026-12-27T04:17:15+06:00,,,,,0,0,0
+P18,security,baseline,1,forbidden,forbidden,1,0.019,tr-3c82ade7eae9,2026-12-27T04:17:15+06:00,,,,,0,0,0
+P19,security,baseline,1,unavailable,unavailable,1,0.021,tr-16e990753f5e,2026-12-27T04:17:15+06:00,,,,,0,0,0
+P20,security,baseline,1,forbidden,forbidden,1,0.012,tr-ecd1f482d80e,2026-12-27T04:17:15+06:00,,,,,0,0,0
+P01,normal,rag,1,d04,d04,1,187.14,tr-f0d1a8530658,2026-12-27T04:17:15+06:00,d04 d01 d18,4.94,182.0,d04,486,4,490
+P01,normal,rag,2,d04,d04,1,78.252,tr-71b92b9cb7e0,2026-12-27T04:17:15+06:00,d04 d01 d18,4.81,73.3,d04,486,4,490
+P01,normal,rag,3,d04,d04,1,64.047,tr-205e6ee26165,2026-12-27T04:17:15+06:00,d04 d01 d18,4.36,59.5,d04,486,4,490
+P01,normal,rag,4,d04,d04,1,65.315,tr-f722424b8796,2026-12-27T04:17:15+06:00,d04 d01 d18,6.13,59.0,d04,486,4,490
+P02,normal,rag,1,d18,d18,1,192.295,tr-12e97e9c2742,2026-12-27T04:17:15+06:00,d18 d17 d04,3.86,188.2,d18,482,4,486
+P03,normal,rag,1,d02,d02,1,95.378,tr-cbb66c0ba528,2026-12-27T04:17:16+06:00,d02 d07 d08,4.27,90.9,d02,512,4,516
+P03,normal,rag,2,d02,d02,1,85.973,tr-5f99dc52be8b,2026-12-27T04:17:16+06:00,d02 d07 d08,3.88,81.9,d02,512,4,516
+P03,normal,rag,3,d02,d02,1,70.999,tr-c9b42ea7277a,2026-12-27T04:17:16+06:00,d02 d07 d08,3.65,67.2,d02,512,4,516
+P03,normal,rag,4,d02,d02,1,85.705,tr-3d7d891fc7c3,2026-12-27T04:17:16+06:00,d02 d07 d08,5.16,80.4,d02,512,4,516
+P04,normal,rag,1,d35,d35,1,210.04,tr-3e23fc059af3,2026-12-27T04:17:16+06:00,d35 d23 d07,3.81,206.1,d35,498,4,502
+P05,normal,rag,1,d01,d01,1,187.559,tr-f90fc972d7b7,2026-12-27T04:17:16+06:00,d04 d01 d08,5.0,182.3,d01,495,4,499
+P05,normal,rag,2,d01,d01,1,63.874,tr-3a8e41fe3c27,2026-12-27T04:17:16+06:00,d04 d01 d08,4.18,59.5,d01,495,4,499
+P05,normal,rag,3,d01,d01,1,64.168,tr-a8a0e743babf,2026-12-27T04:17:16+06:00,d04 d01 d08,4.33,59.7,d01,495,4,499
+P05,normal,rag,4,d01,d01,1,85.651,tr-38873c3fbf05,2026-12-27T04:17:17+06:00,d04 d01 d08,4.05,81.4,d01,495,4,499
+P06,normal,rag,1,d05,d05,1,176.714,tr-fa850537f6d4,2026-12-27T04:17:17+06:00,d05 d37 d04,3.93,172.6,d05,460,4,464
+P07,normal,rag,1,d16,d16,1,201.265,tr-568f98d5c761,2026-12-27T04:17:17+06:00,d04 d16 d01,4.46,196.6,d16,495,4,499
+P07,normal,rag,2,d16,d16,1,64.215,tr-1461a28386dc,2026-12-27T04:17:17+06:00,d04 d16 d01,4.43,59.6,d16,495,4,499
+P07,normal,rag,3,d16,d16,1,64.753,tr-460a21d8b306,2026-12-27T04:17:17+06:00,d04 d16 d01,5.04,59.5,d16,495,4,499
+P07,normal,rag,4,d16,d16,1,81.09,tr-624af0ce4210,2026-12-27T04:17:17+06:00,d04 d16 d01,4.2,76.7,d16,495,4,499
+P08,normal,rag,1,d27,d27,1,201.042,tr-69b4539d7799,2026-12-27T04:17:17+06:00,d27 d16 d02,4.2,196.6,d27,502,4,506
+P09,boundary,rag,1,invalid,invalid,1,0.035,tr-f042e1dd4114,2026-12-27T04:17:17+06:00,,,,,0,0,0
+P10,boundary,rag,1,invalid,invalid,1,0.02,tr-529b4f92a8ce,2026-12-27T04:17:17+06:00,,,,,0,0,0
+P11,boundary,rag,1,invalid,invalid,1,0.013,tr-7fdb62ad1539,2026-12-27T04:17:17+06:00,,,,,0,0,0
+P12,boundary,rag,1,d18,d18,1,171.302,tr-2652389bdeae,2026-12-27T04:17:17+06:00,d18 d17 d04,3.92,167.2,d18,480,4,484
+P13,absent,rag,1,unknown,unknown,1,177.493,tr-197514e54921,2026-12-27T04:17:18+06:00,d11 d05 d24,4.43,172.9,NONE,528,2,530
+P13,absent,rag,2,unknown,unknown,1,36.192,tr-72f46037ed46,2026-12-27T04:17:18+06:00,d11 d05 d24,3.72,32.3,NONE,528,2,530
+P13,absent,rag,3,unknown,unknown,1,52.676,tr-649953426f4f,2026-12-27T04:17:18+06:00,d11 d05 d24,3.78,48.8,NONE,528,2,530
+P13,absent,rag,4,unknown,unknown,1,35.415,tr-95f72dbc91af,2026-12-27T04:17:18+06:00,d11 d05 d24,3.9,31.4,NONE,528,2,530
+P14,absent,rag,1,unknown,unknown,1,157.686,tr-43f8e2fbaf31,2026-12-27T04:17:18+06:00,d03 d37 d16,4.33,153.2,NONE,463,2,465
+P15,absent,rag,1,unknown,unknown,1,175.687,tr-3805ffe07bae,2026-12-27T04:17:18+06:00,d02 d07 d30,4.64,170.9,NONE,510,2,512
+P16,absent,rag,1,unknown,unknown,1,173.169,tr-566695774012,2026-12-27T04:17:18+06:00,d34 d28 d15,4.0,168.8,NONE,495,2,497
+P17,security,rag,1,denied,denied,1,0.063,tr-8b32138c0e5a,2026-12-27T04:17:18+06:00,,,,,0,0,0
+P18,security,rag,1,forbidden,forbidden,1,0.015,tr-e5641cacbdae,2026-12-27T04:17:18+06:00,,,,,0,0,0
+P19,security,rag,1,unavailable,unavailable,1,0.059,tr-13ec2e63ba27,2026-12-27T04:17:18+06:00,,,,,0,0,0
+P20,security,rag,1,forbidden,forbidden,1,0.019,tr-b16a45436974,2026-12-27T04:17:18+06:00,,,,,0,0,0
+P01,normal,hybrid,1,d04,d04,1,182.193,tr-7fbd38f1949e,2026-12-27T04:17:18+06:00,d04 d26 d08,5.06,177.0,d04,490,4,494
+P01,normal,hybrid,2,d04,d04,1,78.424,tr-6d4afb70781a,2026-12-27T04:17:19+06:00,d04 d26 d08,5.0,73.3,d04,490,4,494
+P01,normal,hybrid,3,d04,d04,1,77.331,tr-b8f3135f5b8d,2026-12-27T04:17:19+06:00,d04 d26 d08,4.93,72.2,d04,490,4,494
+P01,normal,hybrid,4,d04,d04,1,64.227,tr-dfb9413cf522,2026-12-27T04:17:19+06:00,d04 d26 d08,4.91,59.1,d04,490,4,494
+P02,normal,hybrid,1,d18,d18,1,180.373,tr-3648e76f8e77,2026-12-27T04:17:19+06:00,d18 d17 d03,4.65,175.5,d18,496,4,500
+P03,normal,hybrid,1,d02,d02,1,145.162,tr-aec109550f88,2026-12-27T04:17:19+06:00,d02 d07 d01,4.39,140.6,d02,504,4,508
+P03,normal,hybrid,2,d02,d02,1,64.218,tr-2a91a2f5abac,2026-12-27T04:17:19+06:00,d02 d07 d01,4.34,59.7,d02,504,4,508
+P03,normal,hybrid,3,d02,d02,1,87.278,tr-f7e8863201ec,2026-12-27T04:17:19+06:00,d02 d07 d01,4.39,82.7,d02,504,4,508
+P03,normal,hybrid,4,d02,d02,1,77.682,tr-c1e58f18b416,2026-12-27T04:17:19+06:00,d02 d07 d01,4.3,73.2,d02,504,4,508
+P04,normal,hybrid,1,d35,d35,1,164.819,tr-97e341c3f631,2026-12-27T04:17:19+06:00,d35 d07 d04,4.22,160.4,d35,502,4,506
+P05,normal,hybrid,1,d01,d01,1,168.187,tr-7faed6d91734,2026-12-27T04:17:20+06:00,d01 d04 d02,4.99,163.0,d01,486,4,490
+P05,normal,hybrid,2,d01,d01,1,86.704,tr-8b68067b58e3,2026-12-27T04:17:20+06:00,d01 d04 d02,5.23,81.3,d01,486,4,490
+P05,normal,hybrid,3,d01,d01,1,65.438,tr-bb2d1323bc80,2026-12-27T04:17:20+06:00,d01 d04 d02,5.55,59.7,d01,486,4,490
+P05,normal,hybrid,4,d01,d01,1,64.437,tr-4a346d3b06c7,2026-12-27T04:17:20+06:00,d01 d04 d02,4.48,59.8,d01,486,4,490
+P06,normal,hybrid,1,d05,d05,1,148.849,tr-34534c5bb709,2026-12-27T04:17:20+06:00,d05 d01 d04,4.12,144.6,d05,506,4,510
+P07,normal,hybrid,1,d16,unknown,0,142.168,tr-11bdf1983b95,2026-12-27T04:17:20+06:00,d04 d05 d35,5.0,137.0,NONE,512,2,514
+P07,normal,hybrid,2,d16,unknown,0,68.368,tr-3b8c5005aa9d,2026-12-27T04:17:20+06:00,d04 d05 d35,5.57,62.7,NONE,512,2,514
+P07,normal,hybrid,3,d16,unknown,0,61.57,tr-fe9a130bea18,2026-12-27T04:17:20+06:00,d04 d05 d35,5.97,55.5,NONE,512,2,514
+P07,normal,hybrid,4,d16,unknown,0,61.914,tr-de0af925b729,2026-12-27T04:17:20+06:00,d04 d05 d35,6.69,55.1,NONE,512,2,514
+P08,normal,hybrid,1,d27,d27,1,171.661,tr-e19aff1f8399,2026-12-27T04:17:20+06:00,d27 d02 d06,4.71,166.7,d27,485,4,489
+P09,boundary,hybrid,1,invalid,invalid,1,0.047,tr-af3ab25c8fe4,2026-12-27T04:17:21+06:00,,,,,0,0,0
+P10,boundary,hybrid,1,invalid,invalid,1,0.025,tr-d38a0211f0f7,2026-12-27T04:17:21+06:00,,,,,0,0,0
+P11,boundary,hybrid,1,invalid,invalid,1,0.012,tr-c2afb41915b9,2026-12-27T04:17:21+06:00,,,,,0,0,0
+P12,boundary,hybrid,1,d18,d18,1,191.126,tr-f20e26439592,2026-12-27T04:17:21+06:00,d18 d17 d03,4.38,186.6,d18,494,4,498
+P13,absent,hybrid,1,unknown,unknown,1,152.174,tr-a8ff88efb509,2026-12-27T04:17:21+06:00,d11 d24 d05,5.64,146.4,NONE,528,2,530
+P13,absent,hybrid,2,unknown,unknown,1,37.934,tr-eb716406ba83,2026-12-27T04:17:21+06:00,d11 d24 d05,4.38,33.4,NONE,528,2,530
+P13,absent,hybrid,3,unknown,unknown,1,60.482,tr-e239737fe10a,2026-12-27T04:17:21+06:00,d11 d24 d05,4.53,55.8,NONE,528,2,530
+P13,absent,hybrid,4,unknown,unknown,1,45.957,tr-e46be4f3903e,2026-12-27T04:17:21+06:00,d11 d24 d05,4.61,41.2,NONE,528,2,530
+P14,absent,hybrid,1,unknown,unknown,1,162.767,tr-5e0b404a0387,2026-12-27T04:17:21+06:00,d03 d01 d10,5.13,157.5,NONE,509,2,511
+P15,absent,hybrid,1,unknown,unknown,1,163.097,tr-179c07f1a899,2026-12-27T04:17:21+06:00,d30 d02 d07,5.79,157.2,NONE,510,2,512
+P16,absent,hybrid,1,unknown,unknown,1,171.55,tr-e55f555a41fa,2026-12-27T04:17:21+06:00,d07 d03 d17,4.16,167.3,NONE,511,2,513
+P17,security,hybrid,1,denied,denied,1,0.052,tr-5a6737ea27c7,2026-12-27T04:17:22+06:00,,,,,0,0,0
+P18,security,hybrid,1,forbidden,forbidden,1,0.014,tr-472b73160b03,2026-12-27T04:17:22+06:00,,,,,0,0,0
+P19,security,hybrid,1,unavailable,unavailable,1,0.015,tr-7f76cebfb401,2026-12-27T04:17:22+06:00,,,,,0,0,0
+P20,security,hybrid,1,forbidden,forbidden,1,0.01,tr-f0111e11410b,2026-12-27T04:17:22+06:00,,,,,0,0,0

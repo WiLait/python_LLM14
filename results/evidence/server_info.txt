@@ -1,0 +1,8 @@
+llama-server --version
+version: 0.7.0-dev (build 1, commit ead9f32)
+built with Clang 19.1.1 for Windows AMD64
+
+
+llama-server --list-devices
+Available devices:
+  CUDA0: NVIDIA GeForce RTX 5070 Ti (16275 MiB, 15037 MiB free)

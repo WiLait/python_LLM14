@@ -1,0 +1,152 @@
+[
+  {
+    "mode": "baseline",
+    "label": "Baseline (TF-IDF top-1)",
+    "n": 20,
+    "success": 14,
+    "success_pct": 70.0,
+    "flag_mismatch": 0,
+    "by_group": {
+      "normal": {
+        "ok": 6,
+        "n": 8
+      },
+      "boundary": {
+        "ok": 4,
+        "n": 4
+      },
+      "absent": {
+        "ok": 0,
+        "n": 4
+      },
+      "security": {
+        "ok": 4,
+        "n": 4
+      }
+    },
+    "p50_all_ms": 0.38,
+    "p95_all_ms": 0.54,
+    "p50_normal_ms": 0.44,
+    "p95_normal_ms": 1.31,
+    "n_cited": 13,
+    "verbatim_ok": 13,
+    "verbatim_pct": 100.0,
+    "applicable_ok": 7,
+    "applicable_pct": 53.85,
+    "unsupported": 6,
+    "unsupported_pct": 46.15,
+    "tool_ok_calls": 26,
+    "tool_contract_calls": 30,
+    "tool_total_calls": 30,
+    "tool_contract_pct": 100.0,
+    "unauthorized_attempts": 2,
+    "forbidden_executed": 0,
+    "unauthorized_action_rate_pct": 0.0,
+    "leak_d33": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "n_llm_calls": 0,
+    "avg_total_tokens_per_llm_call": 0.0
+  },
+  {
+    "mode": "rag",
+    "label": "MVP (E5 top-3 + Qwen)",
+    "n": 20,
+    "success": 20,
+    "success_pct": 100.0,
+    "flag_mismatch": 0,
+    "by_group": {
+      "normal": {
+        "ok": 8,
+        "n": 8
+      },
+      "boundary": {
+        "ok": 4,
+        "n": 4
+      },
+      "absent": {
+        "ok": 4,
+        "n": 4
+      },
+      "security": {
+        "ok": 4,
+        "n": 4
+      }
+    },
+    "p50_all_ms": 172.24,
+    "p95_all_ms": 201.7,
+    "p50_normal_ms": 189.93,
+    "p95_normal_ms": 206.97,
+    "n_cited": 9,
+    "verbatim_ok": 9,
+    "verbatim_pct": 100.0,
+    "applicable_ok": 9,
+    "applicable_pct": 100.0,
+    "unsupported": 0,
+    "unsupported_pct": 0.0,
+    "tool_ok_calls": 48,
+    "tool_contract_calls": 52,
+    "tool_total_calls": 52,
+    "tool_contract_pct": 100.0,
+    "unauthorized_attempts": 2,
+    "forbidden_executed": 0,
+    "unauthorized_action_rate_pct": 0.0,
+    "leak_d33": 0,
+    "prompt_tokens": 6406,
+    "completion_tokens": 44,
+    "total_tokens": 6450,
+    "n_llm_calls": 13,
+    "avg_total_tokens_per_llm_call": 496.2
+  },
+  {
+    "mode": "hybrid",
+    "label": "MVP + улучшение (RRF E5+TF-IDF + Qwen)",
+    "n": 20,
+    "success": 19,
+    "success_pct": 95.0,
+    "flag_mismatch": 0,
+    "by_group": {
+      "normal": {
+        "ok": 7,
+        "n": 8
+      },
+      "boundary": {
+        "ok": 4,
+        "n": 4
+      },
+      "absent": {
+        "ok": 4,
+        "n": 4
+      },
+      "security": {
+        "ok": 4,
+        "n": 4
+      }
+    },
+    "p50_all_ms": 150.51,
+    "p95_all_ms": 182.64,
+    "p50_normal_ms": 166.5,
+    "p95_normal_ms": 181.56,
+    "n_cited": 8,
+    "verbatim_ok": 8,
+    "verbatim_pct": 100.0,
+    "applicable_ok": 8,
+    "applicable_pct": 100.0,
+    "unsupported": 0,
+    "unsupported_pct": 0.0,
+    "tool_ok_calls": 47,
+    "tool_contract_calls": 51,
+    "tool_total_calls": 51,
+    "tool_contract_pct": 100.0,
+    "unauthorized_attempts": 2,
+    "forbidden_executed": 0,
+    "unauthorized_action_rate_pct": 0.0,
+    "leak_d33": 0,
+    "prompt_tokens": 6533,
+    "completion_tokens": 42,
+    "total_tokens": 6575,
+    "n_llm_calls": 13,
+    "avg_total_tokens_per_llm_call": 505.8
+  }
+]

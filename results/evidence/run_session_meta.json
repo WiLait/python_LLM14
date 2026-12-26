@@ -1,0 +1,4 @@
+{
+  "started_at_local": "2026-12-27T04:17:03+06:00",
+  "server_cmd_public": "llama-server -m Qwen2.5-14B-Instruct-Q4_K_M.gguf --alias qwen2.5-14b-instruct --host 127.0.0.1 --port 18467 -c 8192 -ngl 99 --jinja -np 1"
+}

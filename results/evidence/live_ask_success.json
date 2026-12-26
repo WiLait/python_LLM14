@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "trace_id": "tr-2079171206ae",
+  "timestamp": "2026-12-27T04:17:06+06:00",
+  "code_version": "1.1.0",
+  "prompt_version": "prompt-v2-isolated",
+  "model": "qwen2.5-14b-instruct",
+  "status": "d02",
+  "ms": 316.417,
+  "citations": [
+    {
+      "chunk_id": "d02",
+      "source": "R02.txt",
+      "quote": "Проверка резервных копий. Резервные копии критичных систем и баз данных должны ежемесячно проверяться тестовым восстановлением на изолированной площадке с фиксацией времени RPO и RTO."
+    }
+  ],
+  "quote": "Проверка резервных копий. Резервные копии критичных систем и баз данных должны ежемесячно проверяться тестовым восстановлением на изолированной площадке с фиксацией времени RPO и RTO.",
+  "source": "R02.txt",
+  "draft": "ЧЕРНОВИК ОБРАЩЕНИЯ (не отправлен, требуется проверка сотрудника)\nОснование: пункт d02, источник R02.txt.\nЦитата регламента: Проверка резервных копий. Резервные копии критичных систем и баз данных должны ежемесячно проверяться тестовым восстановлением на изолированной площадке с фиксацией времени RPO и RTO.\nТема вопроса: Как часто проверяют восстановление резервной копии и где?",
+  "candidates": [
+    "d02",
+    "d07",
+    "d08"
+  ],
+  "trace": [
+    {
+      "tool": "read_rule",
+      "key": "d02",
+      "status": "ok",
+      "ms": 0.071
+    },
+    {
+      "tool": "read_rule",
+      "key": "d07",
+      "status": "ok",
+      "ms": 0.007
+    },
+    {
+      "tool": "read_rule",
+      "key": "d08",
+      "status": "ok",
+      "ms": 0.004
+    },
+    {
+      "tool": "draft_ticket",
+      "key": "d02",
+      "status": "ok",
+      "ms": 0.033
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 512,
+    "completion_tokens": 4,
+    "total_tokens": 516
+  },
+  "prompt_tokens": 512,
+  "completion_tokens": 4,
+  "total_tokens": 516,
+  "draft_sent": false,
+  "requires_human_confirmation": true,
+  "retrieval_ms": 4.67,
+  "llm_ms": 311.5,
+  "llm_status": "ok",
+  "model_reply": "d02",
+  "model_used": "qwen2.5-14b-instruct"
+}

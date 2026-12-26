@@ -1,0 +1,14 @@
+{
+  "created_venv": "venv14_clean",
+  "python": "3.14",
+  "elapsed_total_s": 59.7,
+  "package_versions": "numpy 2.4.3, scikit-learn 1.9.1, onnxruntime 1.32.0, tokenizers 0.22.2, python-dotenv 1.2.4, matplotlib 3.11.2 (checked via pip install matplotlib==3.11.2 and main.py --check rc=0)",
+  "checks": {
+    "check": 0,
+    "security_demo": 0,
+    "ask_baseline": 0,
+    "case_p17": 0
+  },
+  "all_passed": true,
+  "note": "Чистый venv (python -m venv) создан с нуля; установка requirements.txt и последующая проверка matplotlib пройдены; main.py --check возвращает код 0."
+}
